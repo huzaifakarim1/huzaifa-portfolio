@@ -38,7 +38,7 @@ const counterItems = [
     { value: 1, suffix: "+", label: "Years of Experience" },
     { value: 17, suffix: "+", label: "Projects Completed" },
     { value: 15, suffix: "+", label: "Certifications Earned" },
-    { value: 2200, suffix: "", label: "GitHub Contributions" },
+    { value: 2250, suffix: "", label: "GitHub Contributions" },
 ];
 
 
@@ -158,6 +158,20 @@ const expCards = [
             "Engineered full-stack features across client projects using React, Next.js, Node.js, and Laravel.",
             "Contributed to OmniBix, an AI voice automation platform, by building APIs and enhancing AI agent workflows.",
             "Implemented automation features and improved platform performance across production client projects.",
+        ],
+    },
+    {
+        accent: "#cd163f",
+        techStack: ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL"],
+        // Swap imgPath to "/images/companies/jubilee-crimson.svg" to compare with the crimson wordmark
+        imgPath: "/images/companies/jubilee.svg",
+        logoPath: "/images/companies/jli-logo.svg",
+        title: "Emerging Leaders Tech Graduate — Jubilee Life Insurance",
+        date: "Dec 2026 - Present",
+        responsibilities: [
+            "Exploring data science applications to support technology-driven business solutions and decision-making.",
+            "Applying analytical and problem-solving skills to technical projects and assignments.",
+            "Collaborating with engineering and product teams to optimize application performance and security",
         ],
     },
     // {

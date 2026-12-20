@@ -7,6 +7,25 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const buildTimelineGradient = (cards) => {
+  if (cards.length <= 1) return cards[0]?.accent || "#52aeff";
+  const gapRatio = 0.4;
+  const totalUnits = cards.length + (cards.length - 1) * gapRatio;
+  const stops = cards.flatMap((card, i) => {
+    const color = card.accent || "#52aeff";
+    const startPct = ((i * (1 + gapRatio)) / totalUnits) * 100;
+    const endPct =
+      i === cards.length - 1
+        ? 100
+        : ((i * (1 + gapRatio) + 0.75) / totalUnits) * 100;
+    return [
+      `${color} ${startPct.toFixed(1)}%`,
+      `${color} ${Math.min(100, endPct).toFixed(1)}%`,
+    ];
+  });
+  return `linear-gradient(to bottom, ${stops.join(", ")})`;
+};
+
 const ExperienceSection = () => {
   useGSAP(() => {
     // Cards slide in from left on scroll down, reverse slide out on scroll up
@@ -41,7 +60,7 @@ const ExperienceSection = () => {
         scrollTrigger: {
           trigger: ".timeline",
           start: "top center",
-          end: "70% center",
+          end: "bottom 80%",
           scrub: true,
         },
       }
@@ -85,12 +104,7 @@ const ExperienceSection = () => {
             <div
               className="gradient-line w-1 h-full"
               style={{
-                background: `linear-gradient(to bottom, ${expCards
-                  .map(
-                    (card, i) =>
-                      `${card.accent || "#52aeff"} ${(i / (expCards.length - 1)) * 100}%`
-                  )
-                  .join(", ")})`,
+                background: buildTimelineGradient(expCards),
               }}
             />
           </div>
