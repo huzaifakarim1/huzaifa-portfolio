@@ -8,11 +8,11 @@ const Footer = () => {
           <details className="resume-menu">
             <summary>Download Resume</summary>
             <div className="resume-options">
-              <a href="/resume/muhammad-huzaifa-karim-fullstack-resume.pdf" download>
-                Full-Stack Developer
-              </a>
               <a href="/resume/muhammad-huzaifa-karim-ai-ml-resume.pdf" download>
                 AI / ML &amp; Data Science
+              </a>
+              <a href="/resume/muhammad-huzaifa-karim-fullstack-resume.pdf" download>
+                Full-Stack Development
               </a>
             </div>
           </details>

@@ -66,7 +66,7 @@ Key highlights include:
   experience, with an interactive glow-border photo card.
 - **Contact** — 3D contact scene + EmailJS-powered form with **Message
   Sent / Failed** inline feedback.
-- **Resume download** — pick between Full-Stack and AI/ML resume variants
+- **Resume download** — pick between AI/ML & Data Science and Full-Stack resume variants
   from the footer.
 - **SEO-ready** — Open Graph / Twitter meta tags and a custom SVG favicon.
 
